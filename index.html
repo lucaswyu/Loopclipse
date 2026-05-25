@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Loopclipse</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:white;
+      padding:25px;
+    }
+
+    .container{
+      max-width:500px;
+      margin:auto;
+    }
+
+    .logo{
+      text-align:center;
+      margin-top:30px;
+    }
+
+    .logo h1{
+      font-size:72px;
+      font-weight:900;
+      letter-spacing:-4px;
+    }
+
+    .logo span{
+      color:#5a63ff;
+    }
+
+    .admin{
+      display:inline-block;
+      margin-top:10px;
+      background:#17174a;
+      color:#6d73ff;
+      padding:14px 30px;
+      border-radius:999px;
+      font-size:20px;
+      font-weight:600;
+    }
+
+    .subtitle{
+      margin-top:40px;
+      text-align:center;
+      color:#9d9d9d;
+      font-size:30px;
+      line-height:1.4;
+    }
+
+    .add-btn{
+      margin-top:60px;
+      width:100%;
+      height:95px;
+      border:none;
+      border-radius:30px;
+      background:#5b63ff;
+      color:white;
+      font-size:28px;
+      cursor:pointer;
+      transition:.2s;
+    }
+
+    .add-btn:hover{
+      opacity:.9;
+      transform:scale(1.01);
+    }
+
+    .search-box{
+      margin-top:45px;
+      background:#171717;
+      border-radius:28px;
+      padding:25px 30px;
+      display:flex;
+      align-items:center;
+      gap:18px;
+      color:#9b9b9b;
+      font-size:26px;
+    }
+
+    .search-box input{
+      background:transparent;
+      border:none;
+      outline:none;
+      color:white;
+      width:100%;
+      font-size:26px;
+    }
+
+    .category{
+      margin-top:28px;
+      background:#171717;
+      border-radius:28px;
+      padding:28px 30px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      font-size:24px;
+      color:white;
+      width:60%;
+    }
+
+    .card{
+      margin-top:55px;
+      background:#101010;
+      border:2px solid #1d1d1d;
+      border-radius:35px;
+      padding:35px;
+    }
+
+    .card-top{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .tag{
+      background:#17174a;
+      color:#6d73ff;
+      padding:14px 28px;
+      border-radius:999px;
+      font-size:22px;
+      font-weight:600;
+    }
+
+    .icons{
+      display:flex;
+      gap:25px;
+      font-size:34px;
+      color:#cfcfcf;
+      cursor:pointer;
+    }
+
+    .pokemon{
+      margin-top:40px;
+      font-size:56px;
+      font-weight:700;
+    }
+
+    .desc{
+      margin-top:20px;
+      color:#9b9b9b;
+      font-size:28px;
+      line-height:1.4;
+    }
+
+    .footer{
+      text-align:center;
+      margin-top:60px;
+      color:#8f8f8f;
+      font-size:28px;
+    }
+
+    @media(max-width:600px){
+
+      .logo h1{
+        font-size:58px;
+      }
+
+      .subtitle{
+        font-size:24px;
+      }
+
+      .pokemon{
+        font-size:42px;
+      }
+
+      .desc{
+        font-size:22px;
+      }
+
+      .category{
+        width:100%;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="logo">
+      <h1>loop<span>clipse</span></h1>
+      <div class="admin">MODO ADMIN</div>
+    </div>
+
+    <div class="subtitle">
+      Sistema com busca, biomas e tópicos
+    </div>
+
+    <button class="add-btn">
+      ＋ Adicionar Tópico
+    </button>
+
+    <div class="search-box">
+      🔍
+      <input type="text" placeholder="Pesquisar..." />
+    </div>
+
+    <div class="category">
+      <span>Todas Categorias</span>
+      <span>⌄</span>
+    </div>
+
+    <div class="card">
+
+      <div class="card-top">
+        <div class="tag">Floresta</div>
+
+        <div class="icons">
+          <span>✎</span>
+          <span>🗑</span>
+        </div>
+      </div>
+
+      <div class="pokemon">
+        Bulbassaur
+      </div>
+
+      <div class="desc">
+        Chance de 15% de spawn em floresta
+      </div>
+
+    </div>
+
+    <div class="footer">
+      1 de 1 tópicos
+    </div>
+
+  </div>
+
+</body>
+</html>
